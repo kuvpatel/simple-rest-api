@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/Simple-Rest-Api.Application/Simple-Rest-Api.Application.csproj" Id="add1116a-a946-4f67-9ef0-7128583ac018" />
+  <Project Path="src/Simple-Rest-Api.Domain/Simple-Rest-Api.Domain.csproj" Id="fd9d7dc2-8691-4c33-8a98-5e2e60aa0460" />
+  <Project Path="src/Simple-Rest-Api.Infrastructure/Simple-Rest-Api.Infrastructure.csproj" Id="f9fb1438-4764-4657-9640-10089f6f02f4" />
+  <Project Path="src/Simple-Rest-Api.Api/Simple-Rest-Api.Api.csproj" />
+  <Project Path="tests/Simple-Rest-Api.IntegrationTests/Simple-Rest-Api.IntegrationTests.csproj" Id="a43e351b-3e3f-4bea-b488-c20098ec0d5e" />
+</Solution>

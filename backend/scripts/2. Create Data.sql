@@ -1,0 +1,62 @@
+INSERT INTO dbo.Customers
+(
+    FirstName,
+    LastName,
+    Email
+)
+VALUES
+('John', 'Smith', 'john.smith@example.com'),
+('Emma', 'Johnson', 'emma.johnson@example.com'),
+('Luca', 'Rossi', 'luca.rossi@example.com'),
+('Sofia', 'Bianchi', 'sofia.bianchi@example.com'),
+('Carlos', 'Garcia', 'carlos.garcia@example.com'),
+('Maria', 'Fernandez', 'maria.fernandez@example.com'),
+('Miguel', 'Rodriguez', 'miguel.rodriguez@example.com'),
+('Isabella', 'Martinez', 'isabella.martinez@example.com'),
+('Ana', 'Silva', 'ana.silva@example.com'),
+('Joao', 'Oliveira', 'joao.oliveira@example.com'),
+
+('Wei', 'Chen', 'wei.chen@example.com'),
+('Li', 'Wang', 'li.wang@example.com'),
+('Xiao', 'Liu', 'xiao.liu@example.com'),
+('Mei', 'Zhang', 'mei.zhang@example.com'),
+('Yuki', 'Tanaka', 'yuki.tanaka@example.com'),
+('Haruto', 'Sato', 'haruto.sato@example.com'),
+('Aiko', 'Nakamura', 'aiko.nakamura@example.com'),
+('Min', 'Kim', 'min.kim@example.com'),
+('Jiwoo', 'Park', 'jiwoo.park@example.com'),
+('Hyejin', 'Lee', 'hyejin.lee@example.com'),
+
+('Arjun', 'Patel', 'arjun.patel@example.com'),
+('Priya', 'Sharma', 'priya.sharma@example.com'),
+('Rahul', 'Gupta', 'rahul.gupta@example.com'),
+('Ananya', 'Reddy', 'ananya.reddy@example.com'),
+('Vikram', 'Singh', 'vikram.singh@example.com'),
+('Kavya', 'Nair', 'kavya.nair@example.com'),
+('Mohammed', 'Khan', 'mohammed.khan@example.com'),
+('Aisha', 'Hussain', 'aisha.hussain@example.com'),
+('Nguyen', 'Tran', 'nguyen.tran@example.com'),
+('Linh', 'Pham', 'linh.pham@example.com'),
+
+('Ahmad', 'Al-Farsi', 'ahmad.alfarsi@example.com'),
+('Fatima', 'Al-Hassan', 'fatima.alhassan@example.com'),
+('Omar', 'Rahman', 'omar.rahman@example.com'),
+('Leila', 'Karimi', 'leila.karimi@example.com'),
+('Youssef', 'Benali', 'youssef.benali@example.com'),
+
+('Kwame', 'Mensah', 'kwame.mensah@example.com'),
+('Ama', 'Boateng', 'ama.boateng@example.com'),
+('Thabo', 'Ndlovu', 'thabo.ndlovu@example.com'),
+('Amina', 'Diallo', 'amina.diallo@example.com'),
+('Chinedu', 'Okafor', 'chinedu.okafor@example.com'),
+
+('Oliver', 'Brown', 'oliver.brown@example.com'),
+('Charlotte', 'Wilson', 'charlotte.wilson@example.com'),
+('Liam', 'Murphy', 'liam.murphy@example.com'),
+('Sophie', 'Dubois', 'sophie.dubois@example.com'),
+('Pierre', 'Moreau', 'pierre.moreau@example.com'),
+('Hans', 'Mueller', 'hans.mueller@example.com'),
+('Anna', 'Kowalska', 'anna.kowalska@example.com'),
+('Marek', 'Nowak', 'marek.nowak@example.com'),
+('Elena', 'Popescu', 'elena.popescu@example.com'),
+('Nikola', 'Petrovic', 'nikola.petrovic@example.com');
